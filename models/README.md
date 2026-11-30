@@ -1,0 +1,1 @@
+Place the trained U-Net checkpoint here as `best_model.pth` after training and evaluation. The starter API does not fabricate predictions.

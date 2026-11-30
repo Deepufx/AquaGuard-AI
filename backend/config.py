@@ -1,0 +1,2 @@
+MAX_UPLOAD_MB = 100
+ALLOWED_EXTENSIONS = {".tif", ".tiff"}

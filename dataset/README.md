@@ -1,0 +1,1 @@
+Place the Sen1Floods11 data here. Keep original labels separate from converted binary masks. Document the label mapping and preserve event-level train/validation/test splits.
