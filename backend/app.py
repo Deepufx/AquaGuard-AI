@@ -19,12 +19,19 @@ allowed_origins = [
 ]
 
 extra_origin = os.environ.get("FRONTEND_ORIGIN")
+
 if extra_origin:
     allowed_origins.append(extra_origin.rstrip("/"))
 
 CORS(
     app,
-    resources={r"/api/*": {"origins": allowed_origins}}
+    resources={
+        r"/api/*": {
+            "origins": allowed_origins,
+            "methods": ["GET", "POST", "OPTIONS"],
+            "allow_headers": ["Content-Type"]
+        }
+    }
 )
 
 app.config["MAX_CONTENT_LENGTH"] = 100 * 1024 * 1024
