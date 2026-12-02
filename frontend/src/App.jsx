@@ -27,7 +27,10 @@ import {
   CheckCircle2
 } from "lucide-react";
 
-const API = "http://127.0.0.1:5000";
+const API = (
+  import.meta.env.VITE_API_BASE_URL ||
+  "http://127.0.0.1:5000"
+).replace(/\/$/, "");
 
 function App() {
   const [health, setHealth] = useState("checking");
